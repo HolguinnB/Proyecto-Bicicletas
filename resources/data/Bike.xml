@@ -1,0 +1,34 @@
+<XML version="1.0" encoding="UTF-8">
+<Bicicleta>
+	<Codigo>001</Codigo>
+	<Marca>BMX</Marca>
+	<Color>amarillo</Color>
+	<Tipo>todo terreno</Tipo>
+	<Modelo>2024</Modelo>
+	<Precio>2000000.0</Precio>
+</Bicicleta>
+<Bicicleta>
+	<Codigo>002</Codigo>
+	<Marca>GW</Marca>
+	<Color>gris</Color>
+	<Tipo>todo terreno</Tipo>
+	<Modelo>2024</Modelo>
+	<Precio>3000000.0</Precio>
+</Bicicleta>
+<Bicicleta>
+	<Codigo>003</Codigo>
+	<Marca>WILER</Marca>
+	<Color>rojo</Color>
+	<Tipo>todo terreno</Tipo>
+	<Modelo>2024</Modelo>
+	<Precio>4000000.0</Precio>
+</Bicicleta>
+<Bicicleta>
+	<Codigo>004</Codigo>
+	<Marca>CLIFF</Marca>
+	<Color>cafe</Color>
+	<Tipo>todo terreno</Tipo>
+	<Modelo>2024</Modelo>
+	<Precio>5000000.0</Precio>
+</Bicicleta>
+</XML>

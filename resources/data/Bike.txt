@@ -1,0 +1,4 @@
+001;BMX;amarillo;todo terreno;2024;2000000.0
+002;GW;gris;todo terreno;2024;3000000.0
+003;WILER;rojo;todo terreno;2024;4000000.0
+004;CLIFF;cafe;todo terreno;2024;5000000.0

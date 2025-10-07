@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sales>
+  <sale>
+    <id>V001</id>
+    <bikeCode>001</bikeCode>
+    <customerName>Brayan</customerName>
+    <quantity>1</quantity>
+    <totalAmount>1</totalAmount>
+    <saleDate>2025-10-07</saleDate>
+  </sale>
+</sales>
